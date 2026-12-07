@@ -1,0 +1,206 @@
+Employee_ID,Employee_Name,Department,Job_Role,Gender,Age,Hire_Date,Employment_Status,Annual_Salary_INR,Performance_Rating,Training_Hours,Absence_Days,Location,Email
+EMP001,Vihaan Sharma,Marketing,Campaign Manager,Non-binary,38,2020-09-30,Active,520000.0,2.0,47,3,Indore,vihaan.sharma1@example.com
+EMP002,Sara Rao,Human Resources,HR Analyst,Non-binary,22,2019-01-19,Active,510000.0,2.0,32,0,Delhi,sara.rao2@example.com
+EMP003,Anika Rao,Finance,Finance Analyst,Non-binary,49,2024-08-10,Active,590000.0,1.0,48,5,Mumbai,anika.rao3@example.com
+EMP004,Kabir Iyer,Sales,Sales Associate,Non-binary,27,2019-01-15,Active,720000.0,1.0,22,11,Delhi,kabir.iyer4@example.com
+EMP005,Ira Jain,,HR Executive,Non-binary,45,2018-11-19,Active,940000.0,3.0,53,11,Indore,ira.jain5@example.com
+EMP006,Ishaan Iyer,Sales,Sales Associate,Non-binary,26,2020-08-11,On Leave,360000.0,4.0,17,14,Pune,ishaan.iyer6@example.com
+EMP007,Aadhya Gupta,Marketing,Marketing Executive,Non-binary,38,2025-11-14,Active,1110000.0,1.0,38,5,Bengaluru,aadhya.gupta7@example.com
+EMP008,Saanvi Mehta,Marketing,Content Analyst,Female,56,2020-06-18,On Leave,1110000.0,3.0,53,1,Bengaluru,saanvi.mehta8@example.com
+EMP009,Anaya Verma,Finance,Payroll Executive,Male,57,2026-01-19,On Leave,640000.0,2.0,41,15,Bengaluru,anaya.verma9@example.com
+EMP010,Arjun Mehta,Finance,Finance Analyst,Male,36,2026-05-10,On Leave,,5.0,16,18,Pune,arjun.mehta10@example.com
+EMP011,Ishaan Patel,Operations,Team Lead,Female,52,2019-01-08,Active,1200000.0,1.0,55,3,Bengaluru,ishaan.patel11@example.com
+EMP012,Tara Verma,IT,IT Support Analyst,Female,45,2024-09-06,Active,830000.0,5.0,16,17,Delhi,tara.verma12@example.com
+EMP013,Anika Iyer,Sales,Sales Analyst,female,42,2019-04-02,Resigned,610000.0,4.0,10,14,Pune,anika.iyer13@example.com
+EMP014,Meera Iyer,Finance,Finance Analyst,Non-binary,53,2019-03-12,Active,1040000.0,3.0,53,16,Mumbai,meera.iyer14@example.com
+EMP015,Anika Iyer,Operations,Process Analyst,Male,21,2024-09-19,On Leave,650000.0,4.0,1,3,Mumbai,anika.iyer15@example.com
+EMP016,Vivaan Gupta,Operations,Operations Associate,Non-binary,26,2018-12-17,Active,1170000.0,,52,2,Delhi,vivaan.gupta16@example.com
+EMP017,Riya Jain,Finance,Payroll Executive,Non-binary,37,2023-12-02,Active,1010000.0,4.0,13,17,Pune,riya.jain17@example.com
+EMP018,Saanvi Das,Marketing,Marketing Executive,Female,44,2022-11-30,Active,900000.0,4.0,7,7,Hyderabad,saanvi.das18@example.com
+EMP019,Anika Gupta,,Operations Associate,Female,35,2018-01-30,On Leave,330000.0,1.0,14,2,Hyderabad,anika.gupta19@example.com
+EMP020,Ishaan Mehta,Marketing,Content Analyst,Non-binary,52,2020-05-27,Active,930000.0,2.0,46,18,Bengaluru,ishaan.mehta20@example.com
+EMP021,Kabir Verma,Human Resources,HR Analyst,Non-binary,48,2021-12-22,Active,780000.0,4.0,29,1,Indore,kabir.verma21@example.com
+EMP022,Vivaan Rao,Marketing,Marketing Executive,Male,42,2019-03-24,Active,550000.0,2.0,12,17,Pune,vivaan.rao22@example.com
+EMP023,Ira Gupta, human resources ,HR Executive,Female,49,2024-03-04,Resigned,360000.0,1.0,41,17,Mumbai,ira.gupta23@example.com
+EMP024,Kiara Nair,IT,Software Engineer,Male,34,2022-07-01,Active,310000.0,2.0,24,0,Pune,kiara.nair24@example.com
+EMP025,Kiara Joshi,Marketing,Marketing Executive,Male,56,2025-06-04,Active,1150000.0,4.0,9,6,Hyderabad,kiara.joshi25@example.com
+EMP026,Anika Sharma,Marketing,Campaign Manager,Non-binary,41,2018-08-23,Active,300000.0,5.0,30,16,Indore,anika.sharma26@example.com
+EMP027,Reyansh Verma,Operations,Operations Associate,Female,25,2025-07-28,Active,540000.0,4.0,7,18,Hyderabad,reyansh.verma27@example.com
+EMP028,Aditya Rao,Marketing,Content Analyst,Female,58,2024-05-04,Active,900000.0,3.0,59,8,Mumbai,aditya.rao28@example.com
+EMP029,Anaya Rao,Finance,Accountant,Non-binary,40,2023-02-16,Resigned,640000.0,1.0,0,14,Indore,anaya.rao29@example.com
+EMP030,Anika Gupta,Operations,Process Analyst,Male,37,2019-06-27,Active,680000.0,1.0,56,7,Hyderabad,anika.gupta30@example.com
+EMP031,Diya Khan,Marketing,Marketing Executive,Female,54,2018-02-02,Active,1090000.0,5.0,19,3,Delhi,diya.khan31@example.com
+EMP032,Anika Patel,Sales,Sales Associate,Non-binary,39,15/03/2021,Active,500000.0,3.0,13,8,Indore,anika.patel32@example.com
+EMP033,Kiara Malhotra,Sales,Sales Analyst,Female,23,2018-01-15,Active,660000.0,2.0,40,8,Delhi,kiara.malhotra33@example.com
+EMP034,Kiara Jain,Human Resources,HR Executive,Male,28,2018-11-05,Active,1120000.0,2.0,34,1,Bengaluru,kiara.jain34@example.com
+EMP035,Arjun Sharma,Sales,Sales Analyst,Non-binary,44,2018-06-13,Active,690000.0,2.0,43,7,Bengaluru,arjun.sharma35@example.com
+EMP036,Tara Joshi,it,Finance Analyst,Non-binary,36,2019-10-28,Resigned,460000.0,4.0,1,5,Delhi,tara.joshi36@example.com
+EMP037,Ishaan Mehta,Finance,Accountant,Male,27,2022-04-16,Active,280000.0,4.0,14,6,Mumbai,ishaan.mehta37@example.com
+EMP038,Aarav Das,,Finance Analyst,Male,46,2021-09-06,Active,590000.0,1.0,49,8,Delhi,aarav.das38@example.com
+EMP039,Anika Singh,Human Resources,Recruiter,Female,28,2020-12-05,Active,460000.0,5.0,16,1,Delhi,anika.singh39@example.com
+EMP040,Myra Rao,Operations,Operations Associate,Female,53,2019-04-19,Active,730000.0,5.0,12,8,Hyderabad,myra.rao40@example.com
+EMP041,Anika Das,Marketing,Marketing Executive,Non-binary,33,2022-01-31,Active,790000.0,1.0,60,10,Delhi,anika.das41@example.com
+EMP042,Diya Jain,Sales,Account Manager,Female,47,2021-08-29,Active,750000.0,3.0,35,4,Delhi,diya.jain42@example.com
+EMP043,Reyansh Khan,Operations,Team Lead,Female,40,2022-07-22,Active,,1.0,19,9,Hyderabad,reyansh.khan43@example.com
+EMP044,Myra Nair,IT,Data Analyst,Non-binary,49,2025-07-30,Active,510000.0,5.0,30,5,Delhi,myra.nair44@example.com
+EMP045,Tara Singh,Human Resources,HR Executive,Female,36,2025-07-18,Active,630000.0,2.0,51,6,Bengaluru,tara.singh45@example.com
+EMP046,Tara Malhotra,Human Resources,HR Executive,Male,50,2022-08-25,Active,1040000.0,5.0,12,12,Delhi,tara.malhotra46@example.com
+EMP047,Aarav Kapoor,Human Resources,HR Executive,Non-binary,48,2020-06-15,Active,460000.0,5.0,29,1,Bengaluru,aarav.kapoor47@example.com
+EMP048,Arjun Iyer,IT,Data Analyst,Non-binary,54,2024-04-08,Active,1000000.0,3.0,60,14,Bengaluru,arjun.iyer48@example.com
+EMP049,Anika Nair,Finance,Accountant,Non-binary,51,2023-01-18,Active,570000.0,2.0,53,8,Pune,anika.nair49@example.com
+EMP050,Ira Verma,Marketing,Marketing Executive,Female,39,2020-08-18,Active,580000.0,3.0,20,17,Bengaluru,ira.verma50@example.com
+EMP051,Arjun Joshi,Finance,Finance Analyst,Male,25,2022-08-27,Active,760000.0,3.0,34,14,Bengaluru,arjun.joshi51@example.com
+EMP052,Sara Joshi,Human Resources,Recruiter,Male,57,2022-04-08,Active,850000.0,1.0,60,11,Hyderabad,sara.joshi52@example.com
+EMP053,Anika Iyer,Operations,Team Lead,Female,35,2023-06-23,Active,520000.0,3.0,27,15,Delhi,anika.iyer53@example.com
+EMP054,Saanvi Joshi,Finance,Accountant,Non-binary,50,2019-06-07,Active,1030000.0,5.0,1,12,Indore,saanvi.joshi54@example.com
+EMP055,Kiara Patel,IT,Software Engineer,Male,32,2018-07-25,Active,570000.0,4.0,20,6,Pune,kiara.patel55@example.com
+EMP056,Kiara Mehta,Human Resources,HR Analyst,Female,51,2018-03-21,Active,1190000.0,,3,11,Indore,kiara.mehta56@example.com
+EMP057,Aarav Gupta,Finance,Accountant,Non-binary,22,2024-12-19,Active,430000.0,2.0,8,15,Bengaluru,aarav.gupta57@example.com
+EMP058,Anaya Iyer,Sales,Sales Associate,Male,31,2024-10-17,Active,1010000.0,1.0,49,5,Pune,anaya.iyer58@example.com
+EMP059,Sara Das,IT,Software Engineer,Female,46,2026-01-07,Active,490000.0,1.0,37,7,Delhi,sara.das59@example.com
+EMP060,Tara Iyer,Human Resources,Recruiter,Female,57,2018-06-18,Active,680000.0,5.0,-5,11,Indore,tara.iyer60@example.com
+EMP061,Kiara Malhotra,IT,Data Analyst,Male,27,2022-11-11,Active,700000.0,4.0,45,4,Delhi,kiara.malhotra61@example.com
+EMP062,Anaya Khan,Operations,Operations Associate,Female,51,2023-03-20,On Leave,790000.0,5.0,17,10,Pune,anaya.khan62@example.com
+EMP063,Ira Gupta,IT,IT Support Analyst,Male,57,2024-11-04,On Leave,1090000.0,4.0,21,0,Bengaluru,ira.gupta63@example.com
+EMP064,Kabir Singh,Sales,Sales Associate,Non-binary,42,2021-02-19,Resigned,1000000.0,3.0,35,0,Mumbai,kabir.singh64@example.com
+EMP065,Kiara Nair,,Process Analyst,Female,36,2025-09-29,Active,840000.0,4.0,28,0,Delhi,kiara.nair65@example.com
+EMP066,Ishaan Mehta,Marketing,Campaign Manager,Male,58,2022-02-20,Resigned,840000.0,5.0,33,11,Pune,ishaan.mehta66@example.com
+EMP067,Aadhya Joshi,IT,Data Analyst,Male,38,2021-06-09,Active,560000.0,2.0,7,6,Delhi,aadhya.joshi67@example.com
+EMP068,Reyansh Gupta,Finance,Accountant,Non-binary,51,2021-02-06,Active,1160000.0,5.0,48,16,Mumbai,reyansh.gupta68@example.com
+EMP069,Diya Gupta,Sales,Sales Analyst,Female,32,2021-05-23,Resigned,250000.0,5.0,8,8,Pune,diya.gupta69@example.com
+EMP070,Arjun Das,IT,IT Support Analyst,Male,27,2018-02-20,Active,970000.0,3.0,30,15,Pune,arjun.das70@example.com
+EMP071,Riya Verma,Human Resources,HR Analyst,Female,46,2023-07-08,Active,330000.0,5.0,40,1,Pune,riya.verma71@example.com
+EMP072,Aditya Gupta,Human Resources,Recruiter,Non-binary,56,2026-07-29,Active,770000.0,5.0,38,7,Pune,aditya.gupta72@example.com
+EMP073,Sara Rao,Sales,Account Manager,Female,57,2020/11/08,Active,310000.0,5.0,47,3,Delhi,sara.rao73@example.com
+EMP074,Aditya Patel,Finance,Finance Analyst,Male,32,2024-03-10,Active,330000.0,2.0,0,13,Pune,aditya.patel74@example.com
+EMP075,Vivaan Gupta,Sales,Sales Analyst,Male,39,2025-11-19,Active,820000.0,1.0,43,7,Hyderabad,vivaan.gupta75@example.com
+EMP076,Kabir Rao,Human Resources,HR Executive,Female,55,2020-07-09,Active,1060000.0,2.0,58,8,Pune,kabir.rao76@example.com
+EMP077,Tara Joshi,FINANCE,Process Analyst,Non-binary,39,2022-12-04,Active,390000.0,4.0,44,9,Hyderabad,tara.joshi77@example.com
+EMP078,Anika Nair,IT,IT Support Analyst,Non-binary,26,2024-09-15,Active,290000.0,4.0,47,10,Mumbai,anika.nair78@example.com
+EMP079,Sara Khan,Human Resources,Recruiter,Non-binary,38,2024-06-18,Active,290000.0,2.0,30,16,Mumbai,sara.khan79@example.com
+EMP080,Sara Rao,Marketing,Marketing Executive,Male,52,2019-01-09,Active,840000.0,3.0,26,10,Pune,sara.rao80@example.com
+EMP081,Kiara Joshi,IT,Software Engineer,Female,39,2025-06-06,Active,750000.0,5.0,2,14,Indore,kiara.joshi81@example.com
+EMP082,Saanvi Malhotra,Operations,Team Lead,MALE,21,2025-05-17,Active,930000.0,4.0,26,1,Bengaluru,saanvi.malhotra82@example.com
+EMP083,Ira Iyer,Human Resources,Recruiter,Male,34,2020-12-29,On Leave,940000.0,2.0,59,9,Indore,ira.iyer83@example.com
+EMP084,Aarav Das,Operations,Operations Associate,Non-binary,36,2025-12-17,Active,440000.0,3.0,35,0,Indore,aarav.das84@example.com
+EMP085,Ira Verma,Marketing,Content Analyst,Male,30,2023-08-04,On Leave,1150000.0,3.0,32,8,Mumbai,ira.verma85@example.com
+EMP086,Ira Jain,Finance,Finance Analyst,Female,45,2020-02-20,Active,1000000.0,5.0,47,4,Pune,ira.jain86@example.com
+EMP087,Meera Mehta,Human Resources,Recruiter,Female,39,2026-02-21,Active,620000.0,5.0,37,15,Pune,meera.mehta87@example.com
+EMP088,Myra Jain,Operations,Process Analyst,Non-binary,45,2023-02-09,Active,650000.0,2.0,44,7,Indore,myra.jain88@example.com
+EMP089,Myra Joshi,IT,Data Analyst,Female,45,2022-05-01,Active,,2.0,31,1,Pune,myra.joshi89@example.com
+EMP090,Vihaan Malhotra,IT,IT Support Analyst,Male,27,2023-11-25,On Leave,820000.0,1.0,46,4,Indore,vihaan.malhotra90@example.com
+EMP091,Riya Iyer,Sales,Sales Analyst,Male,42,2024-12-27,On Leave,1120000.0,4.0,41,2,Bengaluru,riya.iyer91@example.com
+EMP092,Myra Das,,Content Analyst,Non-binary,52,2024-01-26,Active,280000.0,5.0,4,7,Mumbai,myra.das92@example.com
+EMP093,Aditya Rao,Human Resources,HR Executive,Female,27,2022-12-23,Active,450000.0,3.0,57,0,Pune,aditya.rao93@example.com
+EMP094,Aadhya Singh,IT,Data Analyst,Female,30,2020-09-27,Active,910000.0,4.0,36,5,Bengaluru,aadhya.singh94@example.com
+EMP095,Tara Das,Finance,Accountant,Male,52,2024-07-16,Active,420000.0,2.0,29,8,Bengaluru,tara.das95@example.com
+EMP096,Diya Das,Operations,Team Lead,Non-binary,31,2018-10-30,Resigned,800000.0,3.0,37,9,Pune,not-an-email
+EMP097,Ira Malhotra,Sales,Account Manager,Non-binary,33,2022-04-25,Active,850000.0,1.0,15,12,Delhi,ira.malhotra97@example.com
+EMP098,Diya Sharma,Marketing,Content Analyst,Non-binary,46,2021-01-29,Active,250000.0,5.0,55,1,Mumbai,diya.sharma98@example.com
+EMP099,Tara Iyer,Sales,Sales Analyst,Non-binary,35,2025-02-20,Active,480000.0,5.0,16,4,Delhi,tara.iyer99@example.com
+EMP100,Vivaan Mehta,IT,IT Support Analyst,Male,23,2024-07-01,Active,700000.0,2.0,5,9,Mumbai,vivaan.mehta100@example.com
+EMP101,Arjun Iyer,Operations,Process Analyst,Male,44,2023-12-15,Resigned,880000.0,3.0,53,5,Pune,arjun.iyer101@example.com
+EMP102,Myra Iyer,Human Resources,Recruiter,Non-binary,50,2018-11-05,Active,420000.0,,55,12,Indore,myra.iyer102@example.com
+EMP103,Anaya Jain,Human Resources,HR Executive,Non-binary,50,2022-02-18,Resigned,1100000.0,3.0,37,12,Delhi,anaya.jain103@example.com
+EMP104,Ishaan Nair,Human Resources,HR Analyst,Non-binary,56,2021-09-05,On Leave,1020000.0,2.0,41,2,Pune,ishaan.nair104@example.com
+EMP105,Kiara Verma,Finance,Accountant,Female,23,2018-06-02,On Leave,620000.0,4.0,7,3,Bengaluru,kiara.verma105@example.com
+EMP106,Ira Singh,Marketing,Content Analyst,Non-binary,55,2022-09-13,Active,990000.0,2.0,56,13,Hyderabad,ira.singh106@example.com
+EMP107,Kiara Mehta,Human Resources,HR Analyst,Male,44,2020-06-08,Active,800000.0,4.0,60,7,Pune,kiara.mehta107@example.com
+EMP108,Anika Kapoor,Marketing,Marketing Executive,Male,43,2018-09-06,Active,740000.0,3.0,12,3,Delhi,anika.kapoor108@example.com
+EMP109,Tara Sharma,Human Resources,HR Executive,Non-binary,42,2020-09-24,Active,400000.0,5.0,13,2,Mumbai,tara.sharma109@example.com
+EMP110,Myra Iyer,Finance,Accountant,Female,21,2021-02-09,active,420000.0,2.0,34,8,Mumbai,myra.iyer110@example.com
+EMP111,Aarav Singh,Finance,Payroll Executive,Female,58,2021-08-19,Active,260000.0,2.0,16,1,Indore,aarav.singh111@example.com
+EMP112,Aditya Nair,IT,IT Support Analyst,Female,44,2023-10-04,Resigned,990000.0,1.0,28,16,Delhi,aditya.nair112@example.com
+EMP113,Meera Mehta,IT,Software Engineer,Male,22,2018-09-07,Active,850000.0,4.0,27,3,Indore,meera.mehta113@example.com
+EMP114,Aditya Singh,Operations,Process Analyst,Non-binary,30,2018-09-27,Active,400000.0,3.0,39,18,Hyderabad,aditya.singh114@example.com
+EMP115,Meera Mehta,IT,Data Analyst,Non-binary,53,2024-10-15,Active,790000.0,1.0,50,-2,Delhi,meera.mehta115@example.com
+EMP116,Kabir Rao,IT,Software Engineer,Non-binary,35,2022-08-22,Active,670000.0,4.0,25,13,Pune,kabir.rao116@example.com
+EMP117,Anaya Singh,Finance,Finance Analyst,Female,51,2018-10-02,Active,350000.0,1.0,5,13,Mumbai,anaya.singh117@example.com
+EMP118,Anika Sharma,Operations,Process Analyst,Non-binary,56,2024-04-19,Resigned,660000.0,1.0,26,11,Delhi,anika.sharma118@example.com
+EMP119,Vivaan Mehta,Operations,Operations Associate,Female,40,2021-12-11,Active,370000.0,5.0,32,6,Indore,vivaan.mehta119@example.com
+EMP120,Aadhya Malhotra,Operations,Team Lead,Non-binary,44,2019-04-16,Resigned,590000.0,5.0,14,13,Hyderabad,aadhya.malhotra120@example.com
+EMP121,Anika Sharma,Operations,Operations Associate,Male,38,2018-04-29,Active,470000.0,3.0,44,9,Mumbai,anika.sharma121@example.com
+EMP122,Sara Das,IT,Software Engineer,Female,25,2019-08-05,Active,1180000.0,1.0,5,16,Pune,sara.das122@example.com
+EMP123,Reyansh Singh,Sales,Sales Analyst,Female,41,2026-09-17,Active,960000.0,5.0,5,1,Indore,reyansh.singh123@example.com
+EMP124,Aditya Mehta,,IT Support Analyst,Female,48,2023-06-13,Active,1010000.0,4.0,26,8,Pune,aditya.mehta124@example.com
+EMP125,Kiara Verma,Sales,Sales Associate,Male,58,2023-06-17,Resigned,910000.0,3.0,2,7,Indore,kiara.verma125@example.com
+EMP126,Kabir Mehta,Finance,Finance Analyst,Female,29,2026-07-28,Active,560000.0,3.0,20,3,Mumbai,kabir.mehta126@example.com
+EMP127,Arjun Rao,Operations,Operations Associate,Non-binary,35,2023-08-12,Active,950000.0,3.0,4,12,Bengaluru,arjun.rao127@example.com
+EMP128,Aditya Malhotra,Sales,Sales Associate,Male,57,2022-10-25,Active,970000.0,4.0,45,13,Pune,aditya.malhotra128@example.com
+EMP129,Reyansh Iyer,Operations,Process Analyst,Female,50,2025-09-25,Active,700000.0,1.0,27,3,Hyderabad,reyansh.iyer129@example.com
+EMP130,Aditya Rao,Sales,Sales Analyst,Non-binary,42,2020-06-26,Active,660000.0,2.0,4,16,Mumbai,aditya.rao130@example.com
+EMP131,Aadhya Singh,Marketing,Campaign Manager,Female,30,2020-08-25,Active,370000.0,2.0,16,6,Indore,aadhya.singh131@example.com
+EMP132,Reyansh Iyer,Marketing,Campaign Manager,Male,52,2023-03-16,Active,1200000.0,5.0,48,18,Delhi,reyansh.iyer132@example.com
+EMP133,Tara Singh,Marketing,Content Analyst,Non-binary,17,2019-09-11,Active,800000.0,1.0,30,14,Hyderabad,tara.singh133@example.com
+EMP134,Vivaan Singh,Operations,Operations Associate,Male,25,2021-06-25,On Leave,830000.0,4.0,2,1,Delhi,vivaan.singh134@example.com
+EMP135,Aditya Khan,Operations,Team Lead,Male,53,2022-04-24,Resigned,830000.0,5.0,35,1,Delhi,aditya.khan135@example.com
+EMP136,Kabir Singh,Operations,Operations Associate,Male,51,2023-08-16,Resigned,430000.0,1.0,28,3,Hyderabad,kabir.singh136@example.com
+EMP137,Reyansh Sharma,Finance,Finance Analyst,Male,49,2022-12-05,Active,910000.0,5.0,39,5,Bengaluru,reyansh.sharma137@example.com
+EMP138,Kiara Iyer,Sales,Account Manager,Female,24,2025-01-28,Active,1060000.0,3.0,4,10,Pune,kiara.iyer138@example.com
+EMP139,Anaya Joshi,Marketing,Campaign Manager,Male,30,2021-09-27,Active,340000.0,5.0,42,4,Delhi,anaya.joshi139@example.com
+EMP140,Saanvi Patel,Operations,Team Lead,Female,26,2021-06-22,Active,,4.0,41,10,Delhi,saanvi.patel140@example.com
+EMP141,Meera Verma,Marketing,Content Analyst,Female,48,2023-09-14,Resigned,700000.0,1.0,23,9,Bengaluru,meera.verma141@example.com
+EMP142,Kabir Gupta,Finance,Accountant,Non-binary,30,2018-11-13,On Leave,610000.0,1.0,32,17,Delhi,kabir.gupta142@example.com
+EMP143,Myra Kapoor,Operations,Operations Associate,Non-binary,29,2024-09-12,Active,720000.0,2.0,10,5,Delhi,myra.kapoor143@example.com
+EMP144,Ira Sharma,IT,IT Support Analyst,Non-binary,44,2025-08-02,Active,1160000.0,2.0,28,9,Hyderabad,ira.sharma144@example.com
+EMP145,Ishaan Mehta,IT,Data Analyst,Male,33,2022-02-15,Active,1100000.0,5.0,28,14,Hyderabad,ishaan.mehta145@example.com
+EMP146,Kiara Patel,Finance,Payroll Executive,Non-binary,29,2020-10-21,ON LEAVE,300000.0,4.0,55,11,Hyderabad,kiara.patel146@example.com
+EMP147,Vihaan Mehta,Human Resources,HR Executive,Female,31,2021-01-22,Resigned,810000.0,5.0,9,13,Bengaluru,vihaan.mehta147@example.com
+EMP148,Aadhya Kapoor,Human Resources,Recruiter,Male,47,2018-08-07,Resigned,740000.0,5.0,23,7,Mumbai,aadhya.kapoor148@example.com
+EMP149,Aarav Singh,Human Resources,HR Analyst,Non-binary,42,2019-08-22,On Leave,410000.0,1.0,18,15,Bengaluru,aarav.singh149@example.com
+EMP150,Ira Khan,Human Resources,HR Analyst,Non-binary,26,2018-03-19,Resigned,560000.0,2.0,53,4,Hyderabad,ira.khan150@example.com
+EMP151,Kiara Verma,Sales,Account Manager,Non-binary,36,2021-05-18,Active,390000.0,1.0,15,13,Indore,kiara.verma151@example.com
+EMP152,Vihaan Malhotra,,Software Engineer,Non-binary,55,2018-03-09,Active,1040000.0,5.0,36,7,Indore,vihaan.malhotra152@example.com
+EMP153,Tara Singh,Finance,Payroll Executive,Female,57,2022-09-03,Resigned,470000.0,1.0,33,11,Hyderabad,tara.singh153@example.com
+EMP154,Meera Jain,Human Resources,HR Executive,Non-binary,45,2023-04-10,Active,290000.0,4.0,23,8,Pune,meera.jain154@example.com
+EMP155,Ishaan Joshi,Marketing,Campaign Manager,Male,27,2026-08-27,Active,980000.0,3.0,8,1,Mumbai,ishaan.joshi155@example.com
+EMP156,Ira Joshi,IT,IT Support Analyst,Female,32,2019-07-07,Active,320000.0,4.0,2,9,Indore,ira.joshi156@example.com
+EMP157,Myra Kapoor,Sales,Account Manager,Non-binary,53,2022-06-20,Active,930000.0,4.0,16,1,Indore,myra.kapoor157@example.com
+EMP158,Myra Mehta,Human Resources,Recruiter,Male,44,2022-11-25,Resigned,750000.0,4.0,57,12,Delhi,myra.mehta158@example.com
+EMP159,Riya Singh,Operations,Operations Associate,Non-binary,38,2018-12-05,Resigned,1170000.0,4.0,5,13,Hyderabad,riya.singh159@example.com
+EMP160,Diya Singh,Human Resources,HR Executive,Non-binary,26,2021-09-05,Active,1080000.0,3.0,19,14,Delhi,diya.singh160@example.com
+EMP161,Ira Singh,IT,IT Support Analyst,Non-binary,23,2026-02-25,Resigned,690000.0,5.0,27,8,Indore,ira.singh161@example.com
+EMP162,Saanvi Singh,Operations,Operations Associate,Female,31,2018-05-08,Active,420000.0,5.0,43,14,Delhi,saanvi.singh162@example.com
+EMP163,Aadhya Singh,IT,IT Support Analyst,Male,57,2018-05-13,Active,1010000.0,2.0,43,14,Hyderabad,aadhya.singh163@example.com
+EMP164,Arjun Jain,Sales,Account Manager,Female,46,2021-07-11,Active,1070000.0,3.0,15,3,Hyderabad,arjun.jain164@example.com
+EMP165,Saanvi Kapoor,Operations,Process Analyst,Non-binary,28,2020-12-08,Resigned,570000.0,4.0,13,9,Mumbai,saanvi.kapoor165@example.com
+EMP166,Vihaan Patel,Human Resources,HR Executive,Non-binary,49,2019-12-09,Active,1150000.0,4.0,5,10,Hyderabad,vihaan.patel166@example.com
+EMP167,Anika Mehta,Sales,Sales Associate,Non-binary,31,2025-12-25,Active,1140000.0,,50,11,Mumbai,anika.mehta167@example.com
+EMP168,Ishaan Iyer,IT,IT Support Analyst,Non-binary,22,2022-01-18,Active,940000.0,5.0,23,14,Indore,ishaan.iyer168@example.com
+EMP169,Diya Rao,Marketing,Content Analyst,Female,51,2023-11-24,Active,760000.0,4.0,52,18,Delhi,diya.rao169@example.com
+EMP170,Aditya Nair,IT,IT Support Analyst,Female,54,2021-11-12,Active,400000.0,5.0,40,18,Bengaluru,aditya.nair170@example.com
+EMP171,Meera Kapoor,Human Resources,HR Executive,Male,67,2023-10-24,Resigned,430000.0,3.0,10,5,Pune,meera.kapoor171@example.com
+EMP172,Meera Kapoor,Sales,Sales Analyst,Non-binary,26,2020-10-23,Active,490000.0,5.0,17,4,Indore,meera.kapoor172@example.com
+EMP173,Meera Das,Finance,Accountant,Non-binary,58,2024-07-06,Active,430000.0,2.0,42,10,Indore,meera.das173@example.com
+EMP174,Vivaan Das,Operations,Team Lead,Male,37,2025-04-21,On Leave,500000.0,5.0,26,0,Pune,vivaan.das174@example.com
+EMP175,Diya Nair,Finance,Finance Analyst,Female,46,2021-05-03,Active,820000.0,1.0,44,1,Bengaluru,diya.nair175@example.com
+EMP176,Kabir Singh,Operations,Process Analyst,Male,30,2021-07-04,Active,1150000.0,3.0,46,11,Hyderabad,kabir.singh176@example.com
+EMP177,Anika Verma,Sales,Account Manager,Female,36,2023-03-26,Active,390000.0,3.0,28,7,Bengaluru,anika.verma177@example.com
+EMP178,Tara Rao,,Finance Analyst,Male,31,2021-09-03,Resigned,970000.0,3.0,12,5,Bengaluru,tara.rao178@example.com
+EMP179,Diya Nair,Human Resources,HR Executive,Non-binary,26,2022-05-30,Active,880000.0,4.0,15,6,Pune,diya.nair179@example.com
+EMP180,Riya Khan,Marketing,Content Analyst,Male,51,2021-03-16,Active,920000.0,1.0,54,3,Delhi,riya.khan180@example.com
+EMP181,Aadhya Iyer,IT,Software Engineer,Female,44,2018-07-05,Active,750000.0,1.0,36,17,Indore,aadhya.iyer181@example.com
+EMP182,Saanvi Jain,IT,Software Engineer,Female,56,2021-02-19,Active,1030000.0,5.0,7,4,Hyderabad,saanvi.jain182@example.com
+EMP183,Aadhya Iyer,Finance,Payroll Executive,Female,33,2024-10-03,Active,890000.0,4.0,32,1,Pune,aadhya.iyer183@example.com
+EMP184,Riya Jain,IT,Data Analyst,Female,30,2024-10-19,Active,890000.0,2.0,20,10,Delhi,riya.jain184@example.com
+EMP185,Diya Khan,Sales,Sales Associate,Male,53,2023-09-19,Active,920000.0,4.0,45,18,Pune,diya.khan185@example.com
+EMP186,Myra Das,Human Resources,HR Analyst,Male,47,2024-07-18,Resigned,630000.0,1.0,38,15,Hyderabad,myra.das186@example.com
+EMP187,Ishaan Joshi,Human Resources,HR Executive,Female,58,2023-05-22,On Leave,450000.0,5.0,40,12,Indore,ishaan.joshi187@example.com
+EMP188,Sara Joshi,Human Resources,Recruiter,Male,33,2018-03-19,Active,800000.0,3.0,26,4,Hyderabad,sara.joshi188@example.com
+EMP189,Tara Kapoor,IT,Software Engineer,Male,24,2025-11-30,Resigned,,5.0,13,17,Hyderabad,tara.kapoor189@example.com
+EMP190,Saanvi Singh,Finance,Accountant,Non-binary,50,2023-12-24,Active,670000.0,5.0,22,8,Pune,saanvi.singh190@example.com
+EMP191,Anika Mehta,Finance,Payroll Executive,Male,40,2026-08-25,Active,600000.0,2.0,44,15,Delhi,anika.mehta191@example.com
+EMP192,Anaya Mehta,Human Resources,HR Executive,Male,57,2025-08-03,Resigned,930000.0,4.0,57,12,Pune,anaya.mehta192@example.com
+EMP193,Vivaan Mehta,Marketing,Campaign Manager,Female,26,2021-11-19,Active,800000.0,3.0,47,15,Pune,vivaan.mehta193@example.com
+EMP194,Anika Joshi,Sales,Sales Analyst,Female,29,2019-03-24,Active,1020000.0,5.0,15,7,Mumbai,anika.joshi194@example.com
+EMP195,Ishaan Sharma,Human Resources,HR Executive,Female,47,2021-09-14,Resigned,1150000.0,4.0,6,4,Bengaluru,ishaan.sharma195@example.com
+EMP196,Riya Nair,Marketing,Marketing Executive,Female,33,2026-06-24,Active,600000.0,3.0,18,1,Hyderabad,riya.nair196@example.com
+EMP197,Vivaan Kapoor,Finance,Finance Analyst,Female,47,2019-12-22,Resigned,280000.0,4.0,50,15,Indore,vivaan.kapoor197@example.com
+EMP198,Aarav Mehta,Operations,Operations Associate,Non-binary,27,2021-10-04,Active,600000.0,4.0,41,17,Hyderabad,aarav.mehta198@example.com
+EMP199,Ira Mehta,Finance,Payroll Executive,Non-binary,28,2021-09-16,Active,440000.0,4.0,41,8,Pune,ira.mehta199@example.com
+EMP200,Diya Khan,Marketing,Content Analyst,Non-binary,33,2019-12-20,Active,1020000.0,4.0,52,13,Delhi,diya.khan200@example.com
+EMP011,Ishaan Patel,Operations,Team Lead,Female,52,2019-01-08,Active,1200000.0,1.0,55,3,Bengaluru,ishaan.patel11@example.com
+EMP051,Arjun Joshi,Finance,Finance Analyst,Male,25,2022-08-27,Active,760000.0,3.0,34,14,Bengaluru,arjun.joshi51@example.com
+EMP101,Arjun Iyer,Operations,Process Analyst,Male,44,2023-12-15,Resigned,880000.0,3.0,53,5,Pune,arjun.iyer101@example.com
+EMP151,Kiara Verma,Sales,Account Manager,Non-binary,36,2021-05-18,Active,390000.0,1.0,15,13,Indore,kiara.verma151@example.com
+EMP191,Anika Mehta,Finance,Payroll Executive,Male,40,2026-08-25,Active,600000.0,2.0,44,15,Delhi,anika.mehta191@example.com
