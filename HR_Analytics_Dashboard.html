@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HR Analytics Dashboard | Week 3</title>
+<script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+<style>
+body{font-family:Arial,sans-serif;margin:0;padding:22px;background:#f3f6fb;color:#172b4d}
+main{max-width:1300px;margin:auto}.hero{background:#172b4d;color:white;padding:22px;border-radius:12px}
+.filter,.card,.chart{background:white;border-radius:12px;padding:15px;box-shadow:0 2px 8px #172b4d12}
+.filter{margin:14px 0;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+select{padding:9px;border:1px solid #ccd5e1;border-radius:8px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.card small{color:#637083}.card strong{display:block;font-size:24px;margin-top:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(390px,1fr));gap:14px;margin-top:14px}.chart{min-width:0}
+.note{font-size:12px;color:#637083;margin-top:16px}
+</style></head><body><main>
+<header class="hero"><h1>HR Analytics Dashboard</h1><div>Workforce · Compensation · Performance · Learning · Attendance</div></header>
+<section class="filter"><b>Department:</b><select id="dept"><option>All departments</option></select><span id="load">Loading dataset…</span></section>
+<section class="cards" id="cards"></section>
+<section class="grid"><div id="headcount" class="chart"></div><div id="salary" class="chart"></div><div id="ratings" class="chart"></div><div id="training" class="chart"></div><div id="absence" class="chart"></div><div id="location" class="chart"></div></section>
+<p class="note">Data source: simulated Week 1 HR dataset in this repository. 200 fictional employee records. Correlation does not imply causation. For learning and demonstration only; not for real employment decisions.</p>
+</main>
+<script>
+const csvUrl='https://raw.githubusercontent.com/adityabhadoria2504-ops/Data-Analysis-Internship/main/hr_employee_data_cleaned.csv';
+let rows=[];
+const avg=(a,k)=>{let v=a.map(r=>Number(r[k])).filter(Number.isFinite);return v.length?v.reduce((s,x)=>s+x,0)/v.length:0};
+const money=x=>'₹'+Math.round(x).toLocaleString('en-IN');
+function chart(id,traces,title,xTitle,yTitle,extra={}){Plotly.react(id,traces,{title,font:{family:'Arial'},paper_bgcolor:'#fff',plot_bgcolor:'#fff',margin:{l:55,r:20,t:55,b:60},xaxis:{title:xTitle},yaxis:{title:yTitle},...extra},{responsive:true,displaylogo:false})}
+function render(){const chosen=document.getElementById('dept').value;const a=chosen==='All departments'?rows:rows.filter(r=>r.Department===chosen);
+const k=[['Employees',a.length],['Avg performance',avg(a,'Performance_Rating').toFixed(2)+'/5'],['Avg salary',money(avg(a,'Annual_Salary_INR'))],['Training hours',avg(a,'Training_Hours').toFixed(1)],['Absence days',avg(a,'Absence_Days').toFixed(1)]];
+document.getElementById('cards').innerHTML=k.map(x=>'<div class="card"><small>'+x[0]+'</small><strong>'+x[1]+'</strong></div>').join('');
+let groups={};a.forEach(r=>(groups[r.Department||'Unknown']??=[]).push(r));let names=Object.keys(groups).sort();
+chart('headcount',[{type:'bar',x:names,y:names.map(n=>groups[n].length),marker:{color:'#367da8'},text:names.map(n=>groups[n].length),textposition:'auto'}],'Employee headcount by department','Department','Employees');
+chart('salary',[{type:'bar',x:names,y:names.map(n=>avg(groups[n],'Annual_Salary_INR')),marker:{color:'#4d9a78'}}],'Average salary by department','Department','Annual salary (INR)');
+chart('ratings',[1,2,3,4,5].map(v=>({type:'bar',name:'Rating '+v,x:names,y:names.map(n=>groups[n].filter(r=>Number(r.Performance_Rating)===v).length)})),'Performance rating distribution','Department','Employees',{barmode:'stack'});
+chart('training',[{type:'scatter',mode:'markers',x:a.map(r=>r.Training_Hours),y:a.map(r=>r.Performance_Rating),text:a.map(r=>r.Employee_ID+' · '+r.Department),marker:{color:'#367da8',opacity:.7}}],'Training hours vs performance','Training hours','Performance rating');
+chart('absence',[{type:'box',x:a.map(r=>r.Department),y:a.map(r=>r.Absence_Days),boxpoints:'outliers',marker:{color:'#d88a48'}}],'Absence days by department','Department','Absence days');
+let loc={};a.forEach(r=>(loc[r.Location||'Unknown']??=[]).push(r));let ln=Object.keys(loc).sort();
+chart('location',[{type:'bar',x:ln,y:ln.map(x=>loc[x].length),marker:{color:ln.map(x=>avg(loc[x],'Performance_Rating')),colorscale:'Blues',showscale:true,colorbar:{title:'Avg rating'}}}],'Headcount by location','Location','Employees');
+}
+Papa.parse(csvUrl,{download:true,header:true,dynamicTyping:true,skipEmptyLines:true,complete:r=>{rows=r.data;let s=document.getElementById('dept');[...new Set(rows.map(x=>x.Department||'Unknown'))].sort().forEach(v=>{let o=document.createElement('option');o.textContent=v;s.appendChild(o)});document.getElementById('load').textContent=rows.length+' records loaded';s.addEventListener('change',render);render();},error:()=>document.getElementById('load').textContent='Could not load source CSV. Check your internet connection.'});
+</script></body></html>
