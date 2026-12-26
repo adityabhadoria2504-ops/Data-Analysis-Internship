@@ -1,110 +1,90 @@
-# HR Data Analyst Internship – Weeks 1–3
+# HR Data Analyst Internship Portfolio
 
-A practical HR analytics portfolio project using a **simulated dataset of 200 fictional employees**. The repository documents the workflow from data collection and cleaning through statistical analysis, visualisation and stakeholder reporting.
+A four-week HR analytics project using a **simulated dataset of 200 fictional employee records**. This repository documents the workflow from data collection and cleaning through statistical analysis, dashboard reporting and exploratory predictive modelling.
 
-> **Dataset note:** All employee records are synthetic. They do not represent a real company or real people. This project is for learning and demonstration only.
+> **Data note:** All employee records are synthetic and intended for educational demonstration only. They do not describe a real employer or real people.
 
 ## Project roadmap
 
-| Week | Focus | Key outputs |
+| Week | Focus | Folder |
 |---|---|---|
-| [Week 1](#week-1--data-collection--preparation) | Data collection and preparation | Cleaned dataset, cleaning workbook, Python cleaning script and report |
-| [Week 2](#week-2--statistical-analysis) | Statistical analysis | Analysis workbook, Python analysis script and statistical report |
-| [Week 3](#week-3--data-visualisation--reporting) | Data visualisation and reporting | Interactive HR dashboard, dashboard workbook and reporting document |
-| [Week 4](#week-4--hr-metrics--predictive-analytics) | HR metrics and predictive analytics | Attrition classification, model evaluation, reproducible Python script and report |
+| 1 | Data collection and preparation | [Week_1](./Week_1/) |
+| 2 | Statistical analysis and trend identification | [Week_2](./Week_2/) |
+| 3 | Data visualization and reporting | [Week_3](./Week_3/) |
+| 4 | HR metrics and predictive analytics | [Week_4](./Week_4/) |
 
----
+Each week has its own README describing the task, files, methods and how to use the deliverables.
 
 ## Week 1 – Data Collection & Preparation
 
-Prepared the simulated HR dataset by identifying and resolving data-quality issues, standardising fields and validating the cleaned output.
+Prepared the simulated HR dataset by identifying data-quality issues, standardising fields and validating the cleaned output.
 
-### Deliverables
-- [`hr_employee_data_raw.csv`](./hr_employee_data_raw.csv) – raw simulated employee data with intentional quality issues.
-- [`hr_employee_data_cleaned.csv`](./hr_employee_data_cleaned.csv) – cleaned dataset used in the later analysis.
-- [`HR_Data_Cleaning_Workbook.xlsx`](./HR_Data_Cleaning_Workbook.xlsx) – raw and cleaned data, cleaning log and validation summary.
-- [`Week_1_HR_Data_Cleaning_Report.docx`](./Week_1_HR_Data_Cleaning_Report.docx) – documentation of the cleaning work.
-- [`clean_hr_data Python script`](./clean_hr_data%20Python%20script) – reproducible Python cleaning script.
+**Key deliverables**
+- [Week 1 README](./Week_1/README_Week1.md)
+- [Raw employee dataset](./Week_1/hr_employee_data_raw.csv)
+- [Cleaned employee dataset](./Week_1/hr_employee_data_cleaned.csv)
+- [Excel cleaning workbook](./Week_1/HR_Data_Cleaning_Workbook.xlsx)
+- [Data cleaning report](./Week_1/Week_1_HR_Data_Cleaning_Report.docx)
+- [Python cleaning script](./Week_1/clean_hr_data.py)
 
-### Cleaning workflow
-1. Remove exact duplicate rows.
-2. Standardise categorical text.
-3. Parse hire dates.
-4. Validate numeric ranges.
-5. Impute missing numeric values using medians.
-6. Label missing categories and invalid email values as `Unknown`.
-7. Validate row counts, unique IDs and summary statistics.
+The cleaning workflow includes duplicate removal, categorical standardisation, date parsing, numeric range validation, missing-value handling and post-cleaning checks. The raw dataset contains 205 rows; five exact duplicate rows were removed, leaving 200 cleaned records.
 
-### Validation results
-- Raw rows: **205**
-- Exact duplicate rows removed: **5**
-- Cleaned rows: **200**
-- Unique employee IDs: **200**
-- Null values after cleaning: **0**
+## Week 2 – Statistical Analysis & Trend Identification
 
-## Week 2 – Statistical Analysis
+Explored descriptive statistics, distributions, correlations and salary differences across departments using the cleaned Week 1 dataset.
 
-Used the cleaned HR dataset to explore workforce patterns and relationships between employee attributes, training, performance and absence. Results are exploratory associations and should not be interpreted as evidence of causation.
+**Key deliverables**
+- [Week 2 README](./Week_2/README_Week2.md)
+- [Statistical analysis workbook](./Week_2/Week_2_HR_Statistical_Analysis.xlsx)
+- [Statistical analysis report](./Week_2/Week_2_Statistical_Analysis_Report.docx)
+- [Python analysis script](./Week_2/week2_analysis_script.py)
+- [Python dependencies](./Week_2/requirements.txt)
 
-### Deliverables
-- [`Week_2_HR_Statistical_Analysis.xlsx`](./Week_2_HR_Statistical_Analysis.xlsx) – statistical analysis workbook.
-- [`week2_analysis_script.py`](./week2_analysis_script.py) – Python analysis script.
-- [`Week_2_Statistical_Analysis_Report.docx`](./Week_2_Statistical_Analysis_Report.docx) – statistical findings and interpretation.
+The analysis includes descriptive summaries, histograms, a salary box plot, scatter plots, Spearman correlations and a one-way ANOVA for salary by department. The results are exploratory associations in synthetic data and do not establish causation.
 
-## Week 3 – Data Visualisation & Reporting
+## Week 3 – Data Visualization & Reporting
 
-Translated the analysis into an interactive dashboard and a written report for reviewing workforce, compensation, performance, learning and attendance patterns.
+Translated the earlier analysis into a dashboard designed to communicate workforce metrics to a non-technical HR audience.
 
-### Deliverables
-- [**Open the interactive HR Analytics Dashboard**](./HR_Analytics_Dashboard.html) – department filter, KPI cards and six visualisations.
-- [`Week_3_HR_Dashboard_Data.xlsx`](./Week_3_HR_Dashboard_Data.xlsx) – supporting dashboard data and summaries.
-- [`Week_3_Visualization_Reporting_Report.docx`](./Week_3_Visualization_Reporting_Report.docx) – visualisation and reporting document.
-- [`README_Week3.md`](./README_Week3.md) – Week 3 notes and dashboard instructions.
+**Key deliverables**
+- [Week 3 README](./Week_3/README_Week3.md)
+- [Interactive HR Analytics Dashboard](./Week_3/HR_Analytics_Dashboard.html)
+- [Dashboard analysis workbook](./Week_3/Week_3_HR_Dashboard_Data.xlsx)
+- [Visualization and reporting document](./Week_3/Week_3_Visualization_Reporting_Report.docx)
 
-### Dashboard views
-- Employee headcount by department.
-- Average salary by department.
-- Performance-rating distribution.
-- Training hours versus performance rating.
-- Absence days by department.
-- Headcount by location.
-
-### Viewing the dashboard
-Open `HR_Analytics_Dashboard.html` in a modern web browser. It loads the cleaned CSV from this repository and uses Plotly.js and Papa Parse from public CDNs, so an internet connection is required for the dashboard to load its charts and data.
+The dashboard includes headcount by department, average salary, performance-rating distribution, training versus performance, absence days and employee location. It reads the cleaned dataset from the Week 1 folder and uses Plotly.js and Papa Parse from public CDNs, so an internet connection is required.
 
 ## Week 4 – HR Metrics & Predictive Analytics
 
-Completed an exploratory classification project investigating whether the available simulated HR attributes distinguish records labelled Resigned from those labelled Active. Twenty On Leave records were excluded because their eventual outcome is unknown. The modelling sample contains 180 records (148 Active and 32 Resigned).
+Completed an exploratory classification exercise investigating whether available HR attributes distinguish records labelled Resigned from those labelled Active.
 
-### Deliverables
-- [Week 4 folder](./Week_4/) – all Week 4 source files and outputs.
-- [Predictive analytics report](./Week_4/Week_4_HR_Predictive_Analytics_Report.md) – methodology, results, interpretation and limitations.
-- [Python modelling script](./Week_4/week4_attrition_model.py) – reproducible preprocessing, training, tuning, validation, evaluation and figure-generation workflow.
-- [Model evaluation JSON](./Week_4/week4_model_evaluation.json) and [cross-validation metrics](./Week_4/week4_model_metrics.csv).
-- [Anonymous holdout predictions](./Week_4/week4_test_predictions.csv).
-- [Week 4 README](./Week_4/README_Week4.md).
+**Key deliverables**
+- [Week 4 README](./Week_4/README_Week4.md)
+- [Predictive analytics report](./Week_4/Week_4_HR_Predictive_Analytics_Report.md)
+- [Python modelling script](./Week_4/week4_attrition_model.py)
+- [Model evaluation JSON](./Week_4/week4_model_evaluation.json)
+- [Cross-validation metrics](./Week_4/week4_model_metrics.csv)
+- [Anonymous holdout predictions](./Week_4/week4_test_predictions.csv)
+- [Python dependencies](./Week_4/requirements.txt)
 
-### Main result and caution
-The logistic regression holdout ROC-AUC was 0.595, but mean training cross-validation ROC-AUC was 0.431, below the 0.50 no-skill reference. The small test set contains only eight resigned records. These results are unstable and do not demonstrate a reliable forward-looking attrition model. The dataset and model are educational only and must not be used for employee-level decisions. See the Week 4 report for full context.
+The modelling sample contains 180 records after excluding 20 employees marked On Leave because their eventual outcome is unknown. The logistic regression model achieved a holdout ROC-AUC of 0.595, while mean training cross-validation ROC-AUC was 0.431. The small sample and unstable validation results do not demonstrate reliable predictive value. This is an educational exercise, not a forward-looking employee risk model.
 
 ## Tools used
-- **Python:** data cleaning and statistical analysis.
-- **Pandas:** data preparation and analysis.
-- **Excel:** data review, validation and analysis workbooks.
-- **HTML, CSS and JavaScript:** interactive dashboard.
-- **Plotly.js:** data visualisation.
-- **GitHub:** project version control and portfolio documentation.
 
-## How to reproduce the work
-1. Clone or download this repository.
-2. Install the Python dependency with `pip install pandas` (install any additional dependencies imported by the individual scripts, if needed).
-3. Run the Week 1 cleaning script to reproduce the cleaning workflow.
-4. Use the cleaned CSV as the input for the Week 2 analysis.
-5. Open the Week 3 HTML dashboard in a browser with an active internet connection.
+- **Excel:** data review, cleaning log, statistical summaries and analysis workbooks.
+- **Python:** data preparation, statistical analysis and predictive modelling.
+- **Pandas, SciPy, NumPy and scikit-learn:** data analysis and machine learning.
+- **HTML, CSS, JavaScript and Plotly.js:** interactive dashboard.
+- **GitHub:** version control and project documentation.
+
+## Reproducibility
+
+Each weekly folder contains its own README and relevant source files. Check the instructions in that folder before running scripts. Week 2 and Week 4 scripts use the cleaned Week 1 dataset or a reproducible copy of it. Some dashboard and chart functionality uses public CDN resources and requires an internet connection.
 
 ## Limitations and responsible use
-The dataset is fictional and intentionally designed for practice. Patterns in this sample are not necessarily representative of any real workforce. Correlation does not imply causation, and group-level summaries should not be used to make decisions about individual employees.
+
+All results are based on a small, simulated dataset. Patterns may not represent real organisations or workforces. Correlation does not imply causation, group averages are not individual assessments, and the Week 4 model is not reliable for operational use. Do not use this project or its model outputs to make hiring, promotion, disciplinary, termination or employee-monitoring decisions.
 
 ---
 
-*Portfolio project – HR Data Analyst Internship, Weeks 1–3.*
+*HR Data Analyst Internship – four-week learning portfolio.*

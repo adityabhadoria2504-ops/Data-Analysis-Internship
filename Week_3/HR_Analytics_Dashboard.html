@@ -21,7 +21,7 @@ select{padding:9px;border:1px solid #ccd5e1;border-radius:8px}
 <p class="note">Data source: simulated Week 1 HR dataset in this repository. 200 fictional employee records. Correlation does not imply causation. For learning and demonstration only; not for real employment decisions.</p>
 </main>
 <script>
-const csvUrl='https://raw.githubusercontent.com/adityabhadoria2504-ops/Data-Analysis-Internship/main/hr_employee_data_cleaned.csv';
+const csvUrl='https://raw.githubusercontent.com/adityabhadoria2504-ops/Data-Analysis-Internship/main/Week_1/hr_employee_data_cleaned.csv';
 let rows=[];
 const avg=(a,k)=>{let v=a.map(r=>Number(r[k])).filter(Number.isFinite);return v.length?v.reduce((s,x)=>s+x,0)/v.length:0};
 const money=x=>'₹'+Math.round(x).toLocaleString('en-IN');
