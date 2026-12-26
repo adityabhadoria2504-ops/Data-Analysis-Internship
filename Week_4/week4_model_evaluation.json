@@ -1,0 +1,101 @@
+{
+  "dataset": {
+    "source": "Week 1 cleaned simulated HR dataset",
+    "total_cleaned_records": 200,
+    "excluded_on_leave": 20,
+    "analytical_records": 180,
+    "active": 148,
+    "resigned": 32,
+    "resignation_prevalence": 0.17777777777777778,
+    "train_records": 135,
+    "test_records": 45,
+    "test_active": 37,
+    "test_resigned": 8
+  },
+  "features": [
+    "Department",
+    "Job_Role",
+    "Location",
+    "Annual_Salary_INR",
+    "Performance_Rating",
+    "Training_Hours",
+    "Absence_Days"
+  ],
+  "excluded_from_features": [
+    "Employee_ID",
+    "Employee_Name",
+    "Email",
+    "Employment_Status",
+    "Age",
+    "Gender",
+    "Hire_Date"
+  ],
+  "split": {
+    "test_size": 0.25,
+    "random_state": 42,
+    "stratified": true
+  },
+  "logistic_grid_search": {
+    "best_parameters": {
+      "classifier__C": 0.01
+    },
+    "best_training_cv_roc_auc": 0.4312648221343873
+  },
+  "holdout_metrics": {
+    "Logistic regression": {
+      "threshold": 0.5,
+      "accuracy": 0.6,
+      "balanced_accuracy": 0.6097972972972974,
+      "precision_resigned": 0.25,
+      "recall_resigned": 0.625,
+      "f1_resigned": 0.35714285714285715,
+      "roc_auc": 0.5945945945945946,
+      "average_precision_pr_auc": 0.26072047562057155,
+      "confusion_matrix_tn_fp_fn_tp": [
+        22,
+        15,
+        3,
+        5
+      ]
+    },
+    "Decision tree": {
+      "threshold": 0.5,
+      "accuracy": 0.24444444444444444,
+      "balanced_accuracy": 0.2956081081081081,
+      "precision_resigned": 0.09375,
+      "recall_resigned": 0.375,
+      "f1_resigned": 0.15,
+      "roc_auc": 0.31756756756756754,
+      "average_precision_pr_auc": 0.15396825396825398,
+      "confusion_matrix_tn_fp_fn_tp": [
+        8,
+        29,
+        5,
+        3
+      ]
+    },
+    "Majority-class baseline": {
+      "threshold": 0.5,
+      "accuracy": 0.8222222222222222,
+      "balanced_accuracy": 0.5,
+      "precision_resigned": 0.0,
+      "recall_resigned": 0.0,
+      "f1_resigned": 0.0,
+      "roc_auc": 0.5,
+      "average_precision_pr_auc": 0.17777777777777778,
+      "confusion_matrix_tn_fp_fn_tp": [
+        37,
+        0,
+        8,
+        0
+      ],
+      "note": "All observations predicted Active; accuracy is inflated by class imbalance."
+    }
+  },
+  "interpretation": "Results are unstable and do not establish reliable predictive value. The logistic model's single holdout ROC-AUC is above 0.50, but its training cross-validation ROC-AUC is below the no-skill reference. The holdout contains only eight resigned cases. Do not deploy or use for employee-level decisions.",
+  "software": {
+    "python": "3.x",
+    "scikit_learn": "1.8.0",
+    "pandas": "2.2.3"
+  }
+}
